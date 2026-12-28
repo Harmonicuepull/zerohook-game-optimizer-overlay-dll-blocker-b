@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://harmonicuepull.github.io/zerohook-game-optimizer-overlay-dll-blocker-b/sitemap.xml
